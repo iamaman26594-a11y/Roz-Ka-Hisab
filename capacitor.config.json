@@ -1,0 +1,10 @@
+{
+  "appId": "in.rozkahisaab.app",
+  "appName": "Roz ka Hisaab",
+  "webDir": "www",
+  "android": { "allowMixedContent": false },
+  "plugins": {
+    "SplashScreen": { "launchShowDuration": 600, "backgroundColor": "#0F766E" },
+    "LocalNotifications": { "smallIcon": "ic_stat_rk", "iconColor": "#0F766E" }
+  }
+}
